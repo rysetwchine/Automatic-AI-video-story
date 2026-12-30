@@ -1,0 +1,6 @@
+{
+  "name": "43Dmaker",
+  "description": "Automated animated story video maker that turns written stories into narrated, animated 9:16 vertical videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
